@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-01T09:44:41.319222+00:00",
+  "generated_at_utc": "2026-12-02T16:36:30.508050+00:00",
   "model": "copper-weekly-strict-governance-v3",
   "frequency": "weekly",
   "forecast_horizon_weeks": 1,
   "model_role": "near_term_market_reference_not_structural_equilibrium",
   "target": "HG=F",
-  "target_source": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=946684800&period2=1796118267&interval=1wk&events=history&includeAdjustedClose=true",
+  "target_source": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=946684800&period2=1796229372&interval=1wk&events=history&includeAdjustedClose=true",
   "series": [
     "LAG_COPPER_LOG",
     "GC=F",
@@ -15,21 +15,21 @@
     "^VIX"
   ],
   "predictor_sources": {
-    "LAG_COPPER_LOG": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=946684800&period2=1796118267&interval=1wk&events=history&includeAdjustedClose=true",
-    "GC=F": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=946684800&period2=1796118267&interval=1wk&events=history&includeAdjustedClose=true",
-    "CL=F": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=946684800&period2=1796118267&interval=1wk&events=history&includeAdjustedClose=true",
-    "DX-Y.NYB": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=946684800&period2=1796118267&interval=1wk&events=history&includeAdjustedClose=true",
-    "^TNX": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=946684800&period2=1796118268&interval=1wk&events=history&includeAdjustedClose=true",
-    "^VIX": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=946684800&period2=1796118268&interval=1wk&events=history&includeAdjustedClose=true"
+    "LAG_COPPER_LOG": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?period1=946684800&period2=1796229372&interval=1wk&events=history&includeAdjustedClose=true",
+    "GC=F": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?period1=946684800&period2=1796229372&interval=1wk&events=history&includeAdjustedClose=true",
+    "CL=F": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?period1=946684800&period2=1796229372&interval=1wk&events=history&includeAdjustedClose=true",
+    "DX-Y.NYB": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?period1=946684800&period2=1796229373&interval=1wk&events=history&includeAdjustedClose=true",
+    "^TNX": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?period1=946684800&period2=1796229373&interval=1wk&events=history&includeAdjustedClose=true",
+    "^VIX": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?period1=946684800&period2=1796229373&interval=1wk&events=history&includeAdjustedClose=true"
   },
   "beta": [
-    0.9511065978440002,
-    0.5684887616111943,
-    0.004881672256995347,
-    -0.003217284542883652,
-    -0.0037985447501565333,
-    -0.0004745558680268295,
-    -0.0025847115984410206
+    0.9511101018053689,
+    0.5684903887406111,
+    0.004889941839725197,
+    -0.0032173098066636194,
+    -0.003797215813519915,
+    -0.00046842228827099244,
+    -0.002581832094612298
   ],
   "means": [
     0.9497617898055148,
@@ -85,16 +85,16 @@
   "metrics": {
     "n": 260,
     "r2": 0.9604,
-    "mape_pct": 2.658,
-    "fit_score_100_minus_mape_pct": 97.342,
-    "accuracy_pct": 97.342,
+    "mape_pct": 2.66,
+    "fit_score_100_minus_mape_pct": 97.34,
+    "accuracy_pct": 97.34,
     "rmse_usd_lb": 0.176,
-    "naive_mape_pct": 2.632,
-    "naive_fit_score_100_minus_mape_pct": 97.368,
-    "naive_accuracy_pct": 97.368,
+    "naive_mape_pct": 2.634,
+    "naive_fit_score_100_minus_mape_pct": 97.366,
+    "naive_accuracy_pct": 97.366,
     "naive_rmse_usd_lb": 0.176,
-    "skill_vs_naive_mse_pct": -0.787,
-    "relative_mape_improvement_pct": -1.0,
+    "skill_vs_naive_mse_pct": -0.789,
+    "relative_mape_improvement_pct": -0.999,
     "direction_accuracy_pct": 53.46,
     "n_weeks_total": 1370,
     "walk_forward_n": 260,
@@ -103,9 +103,9 @@
   },
   "diebold_mariano_vs_persistence": {
     "newey_west_lag": 4,
-    "statistic": -0.4019,
-    "one_sided_p_value": 0.656127,
-    "mean_loss_advantage": -0.00024243111734698506
+    "statistic": -0.4034,
+    "one_sided_p_value": 0.656678,
+    "mean_loss_advantage": -0.0002433402455115034
   },
   "regime_stability": {
     "windows": [
@@ -144,9 +144,9 @@
       {
         "start": "2025-12-04",
         "end": "2026-11-26",
-        "skill_vs_naive_mse_pct": -1.085,
-        "mape_pct": 2.185,
-        "naive_mape_pct": 2.125,
+        "skill_vs_naive_mse_pct": -1.097,
+        "mape_pct": 2.194,
+        "naive_mape_pct": 2.134,
         "positive_skill": false
       }
     ],
@@ -186,46 +186,46 @@
   "uncertainty": {
     "method": "empirical final-OOS log forecast errors; descriptive prediction interval",
     "candidate_80_pct_interval": [
-      5.4036,
-      5.8542
+      5.4293,
+      5.8821
     ],
     "candidate_95_pct_interval": [
-      5.2177,
-      6.0033
+      5.2426,
+      6.0319
     ],
     "persistence_80_pct_interval": [
-      5.413,
-      5.8469
+      5.4391,
+      5.8751
     ],
     "persistence_95_pct_interval": [
-      5.205,
-      6.0096
+      5.2301,
+      6.0386
     ],
     "candidate_80_pct_interval_usd_t": [
-      11912.9,
-      12906.3
+      11969.56,
+      12967.81
     ],
     "candidate_95_pct_interval_usd_t": [
-      11503.06,
-      13235.01
+      11557.95,
+      13298.06
     ],
     "persistence_80_pct_interval_usd_t": [
-      11933.62,
-      12890.21
+      11991.16,
+      12952.38
     ],
     "persistence_95_pct_interval_usd_t": [
-      11475.06,
-      13248.9
+      11530.4,
+      13312.83
     ]
   },
   "live": {
     "as_of_week": "2026-11-26",
-    "anchor_usd_lb": 5.611,
-    "raw_model_fair_value_usd_lb": 5.607531,
-    "raw_model_fair_value_usd_t": 12362.49,
-    "fair_value_usd_lb": 5.609266,
-    "fair_value_usd_t": 12366.31,
-    "predicted_return_pct": -0.031
+    "anchor_usd_lb": 5.638,
+    "raw_model_fair_value_usd_lb": 5.633975,
+    "raw_model_fair_value_usd_t": 12420.79,
+    "fair_value_usd_lb": 5.635987,
+    "fair_value_usd_t": 12425.23,
+    "predicted_return_pct": -0.036
   },
   "rules": {
     "min_training_weeks": 156,

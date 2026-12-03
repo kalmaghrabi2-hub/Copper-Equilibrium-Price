@@ -67,6 +67,7 @@ def fetch_text(url: str) -> str:
         headers={
             "User-Agent": "Mozilla/5.0 Copper-Equilibrium-Price/2.1",
             "Accept": "text/html,application/xhtml+xml",
+            "Cache-Control": "no-cache",
         },
     )
     with urllib.request.urlopen(req, timeout=30) as response:
@@ -111,10 +112,13 @@ def parse_latest(html_text: str) -> dict:
         if not match or match.group(2) not in month_map:
             continue
         dt = datetime(int(match.group(3)), month_map[match.group(2)], int(match.group(1)))
-        cash = num(row[1])
-        three_m = num(row[2])
-        stock = int(round(num(row[3])))
-        if cash <= 0 or three_m <= 0 or stock < 0:
+        try:
+            cash = num(row[1])
+            three_m = num(row[2])
+            stock = int(num(row[3]))
+        except (ValueError, OverflowError):
+            continue
+        if not (0 < cash < float("inf") and 0 < three_m < float("inf") and stock >= 0):
             continue
         return {
             "as_of": dt.date().isoformat(),
@@ -127,6 +131,25 @@ def parse_latest(html_text: str) -> dict:
             "source_url": WESTMETALL_URL,
         }
     raise RuntimeError("No valid copper market row found in Westmetall table")
+
+
+def fetch_market(expected_day: date) -> dict:
+    candidates = []
+    errors = []
+    for url in (WESTMETALL_URL, f"{WESTMETALL_URL}&year={expected_day.year}"):
+        try:
+            market = parse_latest(fetch_text(url))
+            if date.fromisoformat(market["as_of"]) > expected_day:
+                raise ValueError("Westmetall returned a row beyond the completed-date cutoff")
+            market["source_url"] = url
+            if market["as_of"] == expected_day.isoformat():
+                return market
+            candidates.append(market)
+        except (OSError, ValueError, RuntimeError) as exc:
+            errors.append(str(exc))
+    if candidates:
+        return max(candidates, key=lambda row: row["as_of"])
+    raise RuntimeError("Unable to verify a complete Westmetall row: " + "; ".join(errors))
 
 
 def load_json(path: Path):
@@ -192,8 +215,11 @@ def main() -> None:
     stale_reason = None
 
     try:
-        market = parse_latest(fetch_text(WESTMETALL_URL))
         expected_day = expected_latest_completed_day(now_utc)
+        market = fetch_market(expected_day)
+        previous_market = (previous or {}).get("market") or {}
+        if previous_market.get("as_of", "") > market["as_of"]:
+            raise RuntimeError("Westmetall returned a row older than the last verified data")
         observed_day = date.fromisoformat(market["as_of"])
         if observed_day < expected_day:
             data_status = "STALE_LAST_VERIFIED"

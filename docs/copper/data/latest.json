@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-02",
-  "generated_at_utc": "2026-12-03T20:53:10+00:00",
+  "as_of": "2026-12-03",
+  "generated_at_utc": "2026-12-04T10:31:36+00:00",
   "engine_version": "copper-benchmark-aware-2.1",
-  "data_status": "STALE_LAST_VERIFIED",
+  "data_status": "FRESH_PUBLIC_PROXY",
   "market": {
-    "as_of": "2026-12-02",
-    "lme_cash_usd_t": 12296.5,
-    "lme_3m_usd_t": 12330.0,
-    "lme_stock_t": 352375,
-    "cash_3m_spread_usd_t": -33.5,
+    "as_of": "2026-12-03",
+    "lme_cash_usd_t": 12276.5,
+    "lme_3m_usd_t": 12322.0,
+    "lme_stock_t": 347525,
+    "cash_3m_spread_usd_t": -45.5,
     "curve_state": "contango",
     "source": "Westmetall public validation proxy",
     "source_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
   },
   "calibration": {
-    "generated_at_utc": "2026-12-03T20:53:10.449128+00:00",
+    "generated_at_utc": "2026-12-04T10:31:36.188840+00:00",
     "model": "copper-weekly-strict-governance-v3",
     "frequency": "weekly",
     "forecast_horizon_weeks": 1,
@@ -258,7 +258,7 @@
   "model": {
     "calibrated_p_star_usd_t": 12162.9,
     "calibrated_p_star_usd_lb": 5.517,
-    "market_vs_pstar_pct": 1.098397,
+    "market_vs_pstar_pct": 0.933963,
     "status": "PROVISIONAL",
     "confidence": "LOW",
     "publication_role": "REFERENCE_ONLY",
@@ -283,7 +283,7 @@
   "structural_model": {
     "p_star_usd_t": 10469.088447,
     "p_star_usd_lb": 4.748699,
-    "market_vs_structural_pstar_pct": 17.455307,
+    "market_vs_structural_pstar_pct": 17.264269,
     "residual_structural_gap_mt": 2.711236079,
     "optimistic_usd_t": 8599.16355,
     "stress_lower_bound_usd_t": 24500.0,
@@ -303,6 +303,5 @@
     "monthly_fundamental_walk_forward": "BLOCKED",
     "final_calibrated_daily_pstar": "BLOCKED"
   },
-  "model_status": "PROVISIONAL",
-  "stale_reason": "Configured public validation source latest complete row is 2026-12-02, while the latest expected completed weekday is 2026-12-03; missing required full Cash/3M/Stocks set was not fabricated."
+  "model_status": "PROVISIONAL"
 }

@@ -1,20 +1,20 @@
 {
-  "as_of": "2026-12-04",
-  "generated_at_utc": "2026-12-07T02:17:35+00:00",
+  "as_of": "2026-12-07",
+  "generated_at_utc": "2026-12-08T06:59:42+00:00",
   "engine_version": "copper-benchmark-aware-2.1",
   "data_status": "FRESH_PUBLIC_PROXY",
   "market": {
-    "as_of": "2026-12-04",
-    "lme_cash_usd_t": 12106.5,
-    "lme_3m_usd_t": 12175.0,
-    "lme_stock_t": 343825,
-    "cash_3m_spread_usd_t": -68.5,
+    "as_of": "2026-12-07",
+    "lme_cash_usd_t": 12075.5,
+    "lme_3m_usd_t": 12145.0,
+    "lme_stock_t": 340650,
+    "cash_3m_spread_usd_t": -69.5,
     "curve_state": "contango",
     "source": "Westmetall public validation proxy",
     "source_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
   },
   "calibration": {
-    "generated_at_utc": "2026-12-07T02:17:35.156106+00:00",
+    "generated_at_utc": "2026-12-08T06:59:42.740106+00:00",
     "model": "copper-weekly-strict-governance-v3",
     "frequency": "weekly",
     "forecast_horizon_weeks": 1,
@@ -258,7 +258,7 @@
   "model": {
     "calibrated_p_star_usd_t": 12297.38,
     "calibrated_p_star_usd_lb": 5.578,
-    "market_vs_pstar_pct": -1.55224,
+    "market_vs_pstar_pct": -1.804327,
     "status": "PROVISIONAL",
     "confidence": "LOW",
     "publication_role": "REFERENCE_ONLY",
@@ -283,7 +283,7 @@
   "structural_model": {
     "p_star_usd_t": 10469.088447,
     "p_star_usd_lb": 4.748699,
-    "market_vs_structural_pstar_pct": 15.640441,
+    "market_vs_structural_pstar_pct": 15.344331,
     "residual_structural_gap_mt": 2.711236079,
     "optimistic_usd_t": 8599.16355,
     "stress_lower_bound_usd_t": 24500.0,

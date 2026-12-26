@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-23",
-  "generated_at_utc": "2026-12-25T01:06:15+00:00",
+  "generated_at_utc": "2026-12-26T00:56:52+00:00",
   "engine_version": "copper-benchmark-aware-2.1",
   "data_status": "STALE_LAST_VERIFIED",
   "market": {
@@ -14,7 +14,7 @@
     "source_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
   },
   "calibration": {
-    "generated_at_utc": "2026-12-25T01:06:15.592395+00:00",
+    "generated_at_utc": "2026-12-26T00:56:52.094486+00:00",
     "model": "copper-weekly-strict-governance-v3",
     "frequency": "weekly",
     "forecast_horizon_weeks": 1,
@@ -304,5 +304,5 @@
     "final_calibrated_daily_pstar": "BLOCKED"
   },
   "model_status": "PROVISIONAL",
-  "stale_reason": "Configured public validation source latest complete row is 2026-12-23, while the latest expected completed weekday is 2026-12-24; missing required full Cash/3M/Stocks set was not fabricated."
+  "stale_reason": "Configured public validation source latest complete row is 2026-12-23, while the latest expected completed weekday is 2026-12-25; missing required full Cash/3M/Stocks set was not fabricated."
 }

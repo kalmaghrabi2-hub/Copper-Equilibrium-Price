@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-23",
-  "generated_at_utc": "2026-12-27T00:24:14+00:00",
+  "generated_at_utc": "2026-12-28T00:39:08+00:00",
   "engine_version": "copper-benchmark-aware-2.1",
   "data_status": "STALE_LAST_VERIFIED",
   "market": {
@@ -14,7 +14,7 @@
     "source_url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash"
   },
   "calibration": {
-    "generated_at_utc": "2026-12-27T00:24:14.704219+00:00",
+    "generated_at_utc": "2026-12-28T00:39:08.843485+00:00",
     "model": "copper-weekly-strict-governance-v3",
     "frequency": "weekly",
     "forecast_horizon_weeks": 1,
